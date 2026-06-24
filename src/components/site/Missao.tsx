@@ -1,17 +1,17 @@
 export function Missao() {
   return (
-    <section className="bg-primary text-primary-foreground py-24 sm:py-32">
+    <section id="sobre" className="bg-primary text-primary-foreground py-24 sm:py-32">
       <div className="mx-auto max-w-6xl px-5 sm:px-8">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
           <div>
             <span className="text-sm font-semibold uppercase tracking-wider text-accent">
-              Sobre a Humacred
+              Quem Somos: Nossa Missão
             </span>
             <h2 className="mt-4 text-3xl sm:text-4xl font-bold">
-              Especialistas em Crédito para o Varejo
+              Democratizando o Crédito no Varejo
             </h2>
             <p className="mt-6 text-lg text-white/80 leading-relaxed">
-              Somos uma financeira focada no crescimento sustentável do seu negócio. Atuamos com crédito direcionado ao lojista, com processos ágeis e condições que respeitam a realidade do comércio.
+              A Humacred atua na ampliação do acesso ao crédito no varejo, comprometida em aumentar as vendas dos parceiros e democratizar o crédito por meio de tecnologia inclusiva, sempre com transparência e inovação.
             </p>
 
             <div className="mt-8 space-y-4">
@@ -22,8 +22,8 @@ export function Missao() {
                   </div>
                 </div>
                 <div>
-                  <h3 className="font-semibold text-white">Democracia de Crédito</h3>
-                  <p className="mt-1 text-sm text-white/70">Ampliamos o acesso ao crédito com tecnologia inclusiva e transparência.</p>
+                  <h3 className="font-semibold text-white">Tecnologia Inclusiva</h3>
+                  <p className="mt-1 text-sm text-white/70">Ampliamos o acesso ao crédito com tecnologia inclusiva para todos os portes de varejo.</p>
                 </div>
               </div>
 
@@ -34,8 +34,8 @@ export function Missao() {
                   </div>
                 </div>
                 <div>
-                  <h3 className="font-semibold text-white">Tecnologia a Serviço das Pessoas</h3>
-                  <p className="mt-1 text-sm text-white/70">Análise de dados avançada para decisões rápidas e seguras.</p>
+                  <h3 className="font-semibold text-white">Transparência e Inovação</h3>
+                  <p className="mt-1 text-sm text-white/70">Operações claras, flexíveis e adaptadas à realidade de cada parceiro varejista.</p>
                 </div>
               </div>
 
@@ -46,8 +46,8 @@ export function Missao() {
                   </div>
                 </div>
                 <div>
-                  <h3 className="font-semibold text-white">Crescimento Conjunto</h3>
-                  <p className="mt-1 text-sm text-white/70">Seu sucesso é nosso sucesso. Somos parceiros estratégicos.</p>
+                  <h3 className="font-semibold text-white">Crescimento Sustentável</h3>
+                  <p className="mt-1 text-sm text-white/70">Relacionamentos de longo prazo baseados em confiança e resultados mútuos.</p>
                 </div>
               </div>
             </div>
