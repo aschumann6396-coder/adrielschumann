@@ -2,7 +2,10 @@ import { createFileRoute } from "@tanstack/react-router";
 import { Header } from "@/components/site/Header";
 import { Hero } from "@/components/site/Hero";
 import { Missao } from "@/components/site/Missao";
+import { AlcanceParcerias } from "@/components/site/AlcanceParcerias";
 import { Beneficios } from "@/components/site/Beneficios";
+import { DesafioSolucao } from "@/components/site/DesafioSolucao";
+import { ResultadosComprovados } from "@/components/site/ResultadosComprovados";
 import { Processo } from "@/components/site/Processo";
 import { Segmentos } from "@/components/site/Segmentos";
 import { Contato } from "@/components/site/Contato";
@@ -58,7 +61,10 @@ function Index() {
         <main>
           <Hero />
           <Missao />
+          <AlcanceParcerias />
           <Beneficios />
+          <DesafioSolucao />
+          <ResultadosComprovados />
           <Processo />
           <Segmentos />
           <Contato />
